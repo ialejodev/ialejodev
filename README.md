@@ -24,17 +24,6 @@ Desarrollador en etapa inicial enfocado en **desarrollo web**, con experiencia p
 - **Lógica y automatización con Python:** scripts de apoyo y práctica de programación.
 - **Calidad de software:** revisión de flujos, reporte de errores y organización de documentación.
 
----
-
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alejodev23&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats de Alejodev23" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Alejodev23&theme=tokyonight&hide_border=true" alt="GitHub streak de Alejodev23" />
-</p>
-
----
-
 ## 📫 Contacto
 
-- GitHub: [github.com/Alejodev23](https://github.com/Alejodev23)
+- GitHub: [github.com/Alejodev23](https://github.com/ialejodev)
