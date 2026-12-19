@@ -26,4 +26,4 @@ Desarrollador en etapa inicial enfocado en **desarrollo web**, con experiencia p
 
 ## 📫 Contacto
 
-- GitHub: [github.com/Alejodev23](https://github.com/ialejodev)
+- GitHub: [github.com/ialejodev](https://github.com/ialejodev)
